@@ -1,0 +1,12 @@
+# Overview
+### - [Pipeline][Pipe]
+### - [Functioneel Ontwerp][FunOnt]
+### - [Technisch Ontwerp][TechOnt]
+### - [Code Conventie][CodeCon]
+### - [GitFlow][GitFlo]
+
+[Pipe]: https://github.com/yairme/ExamHerkansing/wiki/Pipeline
+[FunOnt]: https://github.com/yairme/ExamHerkansing/wiki/Functioneel-Ontwerp
+[TechOnt]: https://github.com/yairme/ExamHerkansing/wiki/Technisch-Ontwerp
+[CodeCon]: https://github.com/yairme/ExamHerkansing/wiki/Code-Conventie
+[GitCon]: https://github.com/yairme/ExamHerkansing/wiki/GitFlow
