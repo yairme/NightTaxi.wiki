@@ -21,15 +21,16 @@
 - _Weapon prefab gemaakt (PRE_Weapon.prefab)_
 
 ## Branches
-main
-develop
-implementing/'feature naam'
-feature/'feature naam'
-bugfix/'bug naam'
+- main
+- develop
+- implementing/'feature naam'
+- feature/'feature naam'
+- bugfix/'bug naam'
 
+**Push process**
 feature/combat > develop > implementing/combat > develop 
 
-Als alles af is daan pushen we het naar main.
+_Als alles af is dan pushen we het naar main._
 
 
 ## Pull Request
