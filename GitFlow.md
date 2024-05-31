@@ -1,7 +1,7 @@
 - Duidelijk en beknopt de commits houden
-	Naam voorbeeld: 
+	**Naam voorbeeld:** 
 	"Movement Update"
-	Descriptie voorbeeld:
+	**Descriptie voorbeeld:**
 	- Speler kan bewegen door middel van pijltjes (Movement.cs)
 	- Prefab aangepast (PRE_Hero.prefab)
 	- Weapon prefab gemaakt (PRE_Weapon.prefab)
