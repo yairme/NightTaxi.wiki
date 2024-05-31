@@ -43,6 +43,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 > _Onze game is 2D maar wij zijn comfortabeler om in een 3D project te werken. URP gebruiken wij voor mogelijke VFX en Shaders._
 
 | Tools  | Waarom wij ze gebruiken |
+| ------------- | ------------- |
 | ??? | ??? |
 
 ## Naming Convention
