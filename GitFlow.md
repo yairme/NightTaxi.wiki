@@ -1,12 +1,4 @@
-- Duidelijk en beknopt de commits houden
-### Naam voorbeeld: 
-- _"Movement Update"_
-- _"Attack Softlock Bugfix"_
 
-### Descriptie voorbeeld:
-- _Speler kan bewegen door middel van pijltjes (Movement.cs)_
-- _Prefab aangepast (PRE_Hero.prefab)_
-- _Weapon prefab gemaakt (PRE_Weapon.prefab)_
 
 - Pull requests volgen dezelfde regels als commits bet duidelijk en beknopt houden
 
@@ -17,6 +9,16 @@
 - Bij het maken van een branch beginnen we met 'feature/' (en in het geval van een bug fix doen wij 'bugfix/')
 
 - Onder de develop branch maken wij setups zodat dingen één voor één bij elkaar toegevoegd kunnen worden en niet te veel druk valt op de develop branch als er meerdere features binnen komen
+
+- Duidelijk en beknopt de commits houden
+### Naam voorbeeld: 
+- _"Movement Update"_
+- _"Attack Softlock Bugfix"_
+
+### Descriptie voorbeeld:
+- _Speler kan bewegen door middel van pijltjes (Movement.cs)_
+- _Prefab aangepast (PRE_Hero.prefab)_
+- _Weapon prefab gemaakt (PRE_Weapon.prefab)_
 
 ## Branches
 main
