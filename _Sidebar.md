@@ -9,4 +9,4 @@
 [FunOnt]: https://github.com/yairme/ExamHerkansing/wiki/Functioneel-Ontwerp
 [TechOnt]: https://github.com/yairme/ExamHerkansing/wiki/Technisch-Ontwerp
 [CodeCon]: https://github.com/yairme/ExamHerkansing/wiki/Code-Conventie
-[GitCon]: https://github.com/yairme/ExamHerkansing/wiki/GitFlow
+[GitFlo]: https://github.com/yairme/ExamHerkansing/wiki/GitFlow
