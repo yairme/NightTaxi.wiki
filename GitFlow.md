@@ -1,12 +1,12 @@
 - Duidelijk en beknopt de commits houden
 ### Naam voorbeeld: 
-- "Movement Update"
-- "Attack Softlock Bugfix"
+_- "Movement Update"_
+_- "Attack Softlock Bugfix"_
 
 ### Descriptie voorbeeld:
-- Speler kan bewegen door middel van pijltjes (Movement.cs)
-- Prefab aangepast (PRE_Hero.prefab)
-- Weapon prefab gemaakt (PRE_Weapon.prefab)
+_- Speler kan bewegen door middel van pijltjes (Movement.cs)_
+_- Prefab aangepast (PRE_Hero.prefab)_
+_- Weapon prefab gemaakt (PRE_Weapon.prefab)_
 
 - Pull requests volgen dezelfde regels als commits bet duidelijk en beknopt houden
 
