@@ -10,3 +10,4 @@
 - Structs worden aangegeven met 'PascalCase'
 - Serialize komt voor private
 - De volgorde van variabelen zijn Protected - Public - Private en Int/Long/Float/Strings/Bool
+- Actions doen wij in 'PascalCase' en begint altijd met On (Voorbeeld: 'OnPickUp')
