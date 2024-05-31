@@ -1,10 +1,10 @@
-##Volledige gameloop
+## Volledige gameloop
 In onze game ben jij een hero die de wereld wil verkennen en sterker wil worden. Je begint in een klein dorpje waar je bent opgegroeid en gaat vervolgens op reis van dorp naar dorp om te
 laten zien dat jij de sterkste hero zal worden. Dit doe je door middel van enemy battles en sidequests te voltooien op jou reis. Op jou reis kom je obstakels tegen die je zullen tegenhouden
 en jij moet overwinnen, dit is door middel van main quests. Als je dood gaat op jou reis dan zal je terug gebracht worden naar het laatste dorp waar je bent geweest. Terwijl je reist kan je
 items tegenkomen die je helpen op jou reis.
 
-##Items
+## Items
 Er zijn twee type items, equipable en consumable items. Beide type items kan je vinden in je inventory.
 
 Voor equipable items zijn er 3 verschillende varianten: Ringen, kettingen en relics. Elk krijgt zijn eigen slot in jou inventory om deze items te kunnen equipen, je mag maar 1 van elke type dragen.
@@ -12,7 +12,7 @@ Voor equipable items zijn er 3 verschillende varianten: Ringen, kettingen en rel
 Voor consumable items zijn er items die je kunnen healen en exp kunnen geven. Beide type items kan je alleen gebruiken buiten combat dus denk goed na voordat je combat start.
  
 
-##Combat
+## Combat
 Wanneer je een enemy tegenkomt dan start je een RPG-style combat. Tijdens combat zijn er 3 stats van belang die beide jij en de enemy bezitten: Attack (ATK), Health (HP) en Speed (SPD).
 -ATK zorgt er voor dat je harder slaat wanneer je slaat
 -HP laat zien hoe veel health je over hebt. Als dit getal 0 bereikt dan verlies je de combat en wordt je terug gestuurd naar het laatste dorp wat je hebt bezocht
@@ -24,7 +24,7 @@ maar als je het faalt dan neem jij damage. Als jullie allebij hetzelfde kiezen d
 
 Wanneer de combat over is dan krijg je EXP en een kans op items.
 
-##Enemy
+## Enemy
 Tussen dorpen kan je hoog gras vinden, als je door dit hoge gras heen loopt heb je een kans om in combat te gaan met een enemy. De enemies die je kan tegenkomen in hoog gras en het level 
 van de enemies hangt af van waar je bent.
 
@@ -37,12 +37,12 @@ bosses zijn stationary in de overworld en kunnen je pad blokeren of optioneel zi
 droppen ze hun item 100%.
 
 
-##Dorpen
+## Dorpen
 De dorpen bestaan uit huisjes en een heal punt, het heal punt is een plek op de grond waar als je er over heen loopt je jou health terug krijgt en dit is ook het punt waar je respawned
 als je dood gaat in combat. Binnen deze dorpen ben je compleet veilig van combat.
 
 
-##Quests
+## Quests
 De main quest is story-driven en is altijd aanwezig voor de speler, het doel van de quest is om de sterkste baas (sterkste miniboss) te verslaan aan het einde van de game. 
 Tussendoor krijg je minibosses die in jou weg staan van jou pad naar het einde van de game.
 
@@ -51,7 +51,7 @@ kunnen vinden op jou main quest. Side quests kan je vinden door tegen NPCs te pr
 
 
 
-##Prototype Plan
+## Prototype Plan
 Voor ons project gaan wij aan de slag met een prototype van het gameloop concept hierboven, wij gaan 2 dorpen maken (eentje waar je in spawned en de andere waar je naar toe gaat) en het path
 met enemies in het midden. We zorgen er voor dat het combat systeem geheel aanwezig en werkend is volgens de gameloop en zullen 3 unieke enemies maken voor de speler om tegen te vechten in
 het wild. We gaan ook 1 miniboss toevoegen. Je start met 1 equipable item aan het begin van de game.
