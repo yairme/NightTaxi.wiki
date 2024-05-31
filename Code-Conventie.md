@@ -1,0 +1,12 @@
+- Namespaces, classes en functies standaard 'PascalCase'
+- Publics maken gebruik van 'camelCase' en privates maken gebruik van 'PascalCase'
+- Code wordt altijd in het Engels geschreven
+- Tussen elke functie zit een blank space
+- '{ }' Haakjes altijd naar onder duwen
+- Alles moet geschreven worden met brackets
+- Maak alleen comments voor onduidelijke code
+- IEnumerators worden aangegeven met 'PascalCase'
+- Waardes in de IEnumerators zijn 'FULL_CAPS'
+- Structs worden aangegeven met 'PascalCase'
+- Serialize komt voor private
+- De volgorde van variabelen zijn Protected - Public - Private en Int/Long/Float/Strings/Bool
