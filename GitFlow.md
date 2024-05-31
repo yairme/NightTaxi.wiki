@@ -20,13 +20,16 @@
 - _Weapon prefab gemaakt (PRE_Weapon.prefab)_
 
 ## Branches
+- Bij het maken van een branch beginnen we met 'feature/' (en in het geval van een bug fix doen wij 'bugfix/')
+
+### Voorbeeld
 - main
 - develop
 - implementing/'feature naam'
 - feature/'feature naam'
 - bugfix/'bug naam'
 
-- Bij het maken van een branch beginnen we met 'feature/' (en in het geval van een bug fix doen wij 'bugfix/')
+
 
 **Push process**
 - feature/combat > develop > implementing/combat > develop 
