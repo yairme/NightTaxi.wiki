@@ -1,0 +1,32 @@
+- Duidelijk en beknopt de commits houden
+	Naam voorbeeld: 
+	"Movement Update"
+	Descriptie voorbeeld:
+	- Speler kan bewegen door middel van pijltjes (Movement.cs)
+	- Prefab aangepast (PRE_Hero.prefab)
+	- Weapon prefab gemaakt (PRE_Weapon.prefab)
+
+- Pull requests volgen dezelfde regels als commits bet duidelijk en beknopt houden
+
+- Pull requests gaan richting de 'develop branch' voordat ze naar 'main' gaan. Als dat klaar is dan wordt alles overgesuurd naar 'main'
+
+- Pull requests moeten eerst nagekeken worden door de Lead Developer voordat de merge kan beginnen.
+
+- Bij het maken van een branch beginnen we met 'feature/' (en in het geval van een bug fix doen wij 'bugfix/')
+
+- Onder de develop branch maken wij setups zodat dingen één voor één bij elkaar toegevoegd kunnen worden en niet te veel druk valt op de develop branch als er meerdere features binnen komen
+
+## Branches
+main
+develop
+implementing/'feature naam'
+feature/'feature naam'
+bugfix/'bug naam'
+
+feature/combat > develop > implementing/combat > develop 
+
+Als alles af is daan pushen we het naar main.
+
+
+## Pull Request
+- Pull request naam is het branch naam, de descriptie is what je gaat pushen
