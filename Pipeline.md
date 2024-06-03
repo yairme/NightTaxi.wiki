@@ -4,6 +4,8 @@
 | George  | Developer / Notulist / SCRUM Master |
 | Stefan     | Lead Developer |
 | Yair       | Developer / Product Manager |
+| Solane | Artist |
+| Indy | Lead Artist |
 
 ## File opslag & Communicatie methode
 **GitHub:**
