@@ -55,3 +55,10 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | Shadergraph            | SG_           |
 | VFX Graph            | VFX_           |
 | UI            | UI_           | 
+| Mesh | ME_ |
+| Texture | TX_ |
+| Normal Texture | TX_'Naam'Normal |
+| Basemap Texture | TX_'Naam'Basemap |
+| Default Texture | TX_'Naam'Default |
+| Height Texture | TX_'Naam'Height |
+| Roughness Texture | TX_'Naam'Roughness |
