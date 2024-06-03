@@ -63,5 +63,5 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | Height Texture | TX_'Naam'Height |
 | Roughness Texture | TX_'Naam'Roughness |
 
-##File Overdracht
+## File Overdracht
 Van de gebruikte programma's (illustrator, Photoshop, Word, Powerpoint, After Effects, Procreate) worden de bestanden overgezet naar png, jpeg, pdf of vector art. Daarna kan het in de juiste map gezet worden in GitHub en teams met de goeie bestandnaam.
