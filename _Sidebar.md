@@ -7,7 +7,7 @@
 ### - [GitFlow][GitFlo]
 ### - [Persoonlijke Mechanics][PoMe]
 
-[Pip]: https://github.com/yairme/ExamHerkansing/wiki
+[hom]: https://github.com/yairme/ExamHerkansing/wiki
 [Pipe]: https://github.com/yairme/ExamHerkansing/wiki/Pipeline
 [FunOnt]: https://github.com/yairme/ExamHerkansing/wiki/Functioneel-Ontwerp
 [TechOnt]: https://github.com/yairme/ExamHerkansing/wiki/Technisch-Ontwerp
