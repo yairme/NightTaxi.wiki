@@ -4,12 +4,8 @@ laten zien dat jij de sterkste hero zal worden. Dit doe je door middel van enemy
 en jij moet overwinnen, dit is door middel van main quests. Als je dood gaat op jou reis dan zal je terug gebracht worden naar het laatste dorp waar je bent geweest. Terwijl je reist kan je
 items tegenkomen die je helpen op jou reis.
 
-## Items
-Er zijn twee type items, equipable en consumable items. Beide type items kan je vinden in je inventory.
-
-Voor equipable items zijn er 3 verschillende varianten: Ringen, kettingen en relics. Elk krijgt zijn eigen slot in jou inventory om deze items te kunnen equipen, je mag maar 1 van elke type dragen.
-
-Voor consumable items zijn er items die je kunnen healen en exp kunnen geven. Beide type items kan je alleen gebruiken buiten combat dus denk goed na voordat je combat start.
+## Movement
+De taxi beweegd via de pijltjes toetsen en draaid richting van het pijltje op. Acheruit gaan van de taxi gebeurd gelijk want als je vooruit kan kun je ook achteruit. Alleen als die naar links/rechts wilt wacht de taxi tot er een bocht is zodat de taxi niet de muur in gaat. Als je rechtdoor tegen een muur aanrijd stopt de taxi met rijden en wacht de taxi op input van de player. De snelheid is 100% of 0% en hoeft niet op te starten of af te remmen.
  
 
 ## Combat
