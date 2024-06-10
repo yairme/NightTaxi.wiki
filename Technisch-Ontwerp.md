@@ -1,1 +1,5 @@
-WIP
+## Movement
+De movement gaat volledig vanuit de taxi. Deze zal altijd vooruit rijden, als die bij een bocht komt word er gekenen of er input is, is er input draaid de taxi die kant op als er geen muur is. De input houden we bij doormiddel van ENUMS of de taxi links, rechts, of niks wilt doen. Ook houden we de huidige richting bij met een aparte ENUM zodat je makkelijk naar achter kan.
+De bocht en de taxi hebben een kleine trigger als de triggers elkaar aanraken word de taxi op de plek van de trigger gezet. Zodat de taxi na een bocht altijd in het midden van de weg is. Of een bocht ook gemaakt kan worden of als de taxi tegen een muur dreigd te rijden word gecheckt met raycasts.
+### Movement Update
+De movement werk niet meer vanuit de taxi maar vanuit de wereld met maar 1 soort ENUM. Waardoor de raycasts/bochten makkelijker te maken zijn omdat de waardes vast zijn, en de code minder verwarrend. Nadeel is wel dat de camera niet mag draaien want dan kloppen de inputs niet meer. 
