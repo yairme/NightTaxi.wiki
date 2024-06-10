@@ -24,7 +24,7 @@
 - implementing/'feature naam'
 - feature/'feature naam'
 - bugfix/'bug naam'
-
+- balance/'feature balance naam'
 
 
 **Push process**
