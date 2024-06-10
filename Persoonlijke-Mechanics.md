@@ -2,3 +2,12 @@
 ### taxi Movement
 zorgt ervoor dat de taxi in de map kan rondbewegen.
 ![VisualMovementSheet](https://github.com/yairme/NightTaxi/assets/70897837/0b43bfa8-b890-4fd9-9c0c-e98d76a8da4e)
+
+
+## Yair
+
+### PickUpAndDrop
+
+Vindt en selecteert een vast aantal locaties om passagiers af te zetten, waarbij wordt bijgehouden hoeveel passagiers je hebt en welke locaties actief zijn, waardoor je punten krijgt bij het afzetten van passagiers, evenals de tijd.
+![PickUpAndDrop](https://github.com/yairme/NightTaxi/assets/35409296/2f61c11e-661d-479f-942f-5143a24ed3b2)
+
