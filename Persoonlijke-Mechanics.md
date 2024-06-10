@@ -11,7 +11,11 @@ zorgt ervoor dat de taxi in de map kan rondbewegen.
 ### PickUpAndDrop
 
 Vindt en selecteert een vast aantal locaties om passagiers af te zetten, waarbij wordt bijgehouden hoeveel passagiers je hebt en welke locaties actief zijn, waardoor je punten krijgt bij het afzetten van passagiers, evenals de tijd.
-```Mermaid
+```mermaid
+flowchart TD
+    A[Player] --> B[PickUp]
+    B --> C[Drop]
+    C --> A
 ```
 ![PickUpAndDrop](https://github.com/yairme/NightTaxi/assets/35409296/2f61c11e-661d-479f-942f-5143a24ed3b2)
 
