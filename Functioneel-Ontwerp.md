@@ -10,7 +10,7 @@ De taxi beweegd via de pijltjes toetsen en draaid richting van het pijltje op. A
 De game draait om het heen en weer brengen van passagiers in jou taxi. Dit systeem gaat opgebroken worden in twee scripts. Het eerste script gaat over het detecteren van de passagiers om opgepikt en  afgezet te worden door de player. Het tweede script maakt afzet punten gelijk aan het aantal passagiers wat jij meeneemt.
 
 ### Time
-De lose conditie krijg je als je geen tijd meer over hebt, dus dit is een belangrijke mechanic. Je start met een set amount of time en dat begint langzamerhand naar beneden te tikken. Wanneer de speler een passagier op pikt in hun taxi komt er een beetje extra tijd bij. Deze tijd die je krijgt wordt aangepast om er voor te zorgen dat de game door kan blijven gaan maar niet eindeloos lang.
+De timer is de ‘lose condition’ van onze game. Je krijgt een minuut aan de start en wanneer het 0 bereikt is het spel voorbij. Je kan meer tijd verdienen door het objective van de game te voltooien, dat is mensen rond brengen naar de juiste plekken. Elke keer wanneer je weer mensen op pakt in het midden krijg je 15 seconden erbij. Probeer dit zo veel mogelijk te balanceren om zo lang mogelijk te blijven spelen.
 
 ### Score
 De win conditie zit grotendeels achter de score, deze win conditie is dan dus een hoge score halen. Wanneer het spel voorbij is dan krijg je een display van je score en kan je terug gaan naar het Main Menu.
