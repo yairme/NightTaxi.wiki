@@ -1,6 +1,7 @@
 ## Stefan
 ### taxi Movement
 zorgt ervoor dat de taxi in de map kan rondbewegen.
+
 ![image](https://github.com/yairme/NightTaxi/assets/70897837/5710a463-4054-4a48-9224-13660885d781)
 ![VisualMovementSheet](https://github.com/yairme/NightTaxi/assets/70897837/0b43bfa8-b890-4fd9-9c0c-e98d76a8da4e)
 
