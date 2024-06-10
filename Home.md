@@ -14,7 +14,7 @@
 [SprintPlanning](https://github.com/yairme/NightTaxi/tree/main/Documentatie/SprintPlanning)
 
 - K2w2 Presenteert het opgeleverde werk
-[Presentatie](https://github.com/yairme/NightTaxi/tree/main/Documentatie/Presentatie)
+[Presentatie?](https://github.com/yairme/NightTaxi/tree/main/Documentatie/Presentatie)
 
 - K2w3 Reflecteert op het werk
 [Reflectie](https://github.com/yairme/NightTaxi/tree/main/Documentatie/Retrospectives)
