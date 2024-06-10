@@ -1,6 +1,8 @@
 ## Gameloop
 In onze game ben jij een taxi chauffeur die zo snel mogelijk probeert passagiers naar de juiste plekken te brengen. De passagiers worden in het midden opgehaald en er passen een totaal van 3 passagiers in jou taxi. Elke passagier heeft zijn eigen locatie waar hij/zij heen moet. Na het weg brengen van één passagier heb jij de keuze om door te gaan naar de volgende locatie of terug te gaan naar het midden om een nieuwe passagier op te halen. Het spel is gebaseerd op een timer die constant door tikt en als je een passagier oppikt krijg je een beetje extra tijd. De win conditie is om een zo hoog mogelijke score te halen voordat de tijd voorbij is.
 
+![Mockup_2](https://github.com/yairme/NightTaxi/assets/70896922/26c01eb3-f615-4885-a2a4-bc243b9aef6e)
+
 ### Movement
 De taxi beweegt als volgt, je hebt geforceerde movement langs de wegen die wij maken. Naast bochten maken kan je alleen vooruit bewegen en Als je tegen een muur aankomt sta je stil tot je een correcte richting aan geeft.
 
