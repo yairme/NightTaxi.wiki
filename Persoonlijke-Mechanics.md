@@ -16,4 +16,6 @@ Vindt en selecteert een vast aantal locaties om passagiers af te zetten, waarbij
 ## George
 
 ### Timer
+De speler heeft bijna geen tijd meer maar hij pakt meer passagiers op en krijgt er snel tijd bij
+![MockUpTimer](https://github.com/yairme/NightTaxi/assets/70896922/d466139b-8167-4fae-a942-b201ca5d6bc0)
 
